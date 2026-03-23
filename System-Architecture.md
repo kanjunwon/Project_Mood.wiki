@@ -1,4 +1,4 @@
-# System Architecture: 감정서가 (Emotion Library)
+# System Architecture: 감정서가 (Project_Mood)
 
 본 서비스는 서비스의 **비즈니스 안정성**과 **AI 연산의 유연성**을 극대화하기 위해 **'Polyglot MSA(Microservice Architecture)'** 구조를 채택했습니다. 
 
