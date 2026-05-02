@@ -16,4 +16,4 @@
 
 ### Management (관리)
 - [회의록 (Meeting Minutes)](Meeting-Minutes) : 주간 보고 및 교수님 피드백 기록
-- [프로젝트 로드맵 (Roadmap)](Project-Roadmap) : 기획서 및 요구사항 정의서 작성 일정
+- [프로젝트 로드맵 (Roadmap)](Project-Roadmap) : 프로젝트 구성도 기록
